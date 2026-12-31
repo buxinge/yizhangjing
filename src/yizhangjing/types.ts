@@ -1,7 +1,6 @@
 import type { BirthInput } from "../bazi/types";
 
 export const YIZHANGJING_ENGINE_VERSION = "yizhangjing-engine/1.0.0";
-export const YIZHANGJING_NARRATIVE_PROTOCOL = "yizhangjing-grounded-reading/1.0.0";
 
 export type YizhangjingBranch =
   | "子" | "丑" | "寅" | "卯" | "辰" | "巳"
